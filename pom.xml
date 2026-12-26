@@ -43,7 +43,7 @@
         <commons-csv.version>1.14.1</commons-csv.version>
         <groovy-templates.version>4.0.34</groovy-templates.version>
         <guava.version>32.1.3-jre</guava.version>
-        <springdoc-openapi-starter-webmvc-ui.version>2.10.2</springdoc-openapi-starter-webmvc-ui.version>
+        <springdoc-openapi-starter-webmvc-ui.version>2.10.3</springdoc-openapi-starter-webmvc-ui.version>
         <springdoc-openapi-common.version>1.8.0</springdoc-openapi-common.version>
     </properties>
 
